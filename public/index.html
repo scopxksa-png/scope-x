@@ -1,0 +1,1200 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سكوب إكس | Scope X — مصنع تشكيل الأكريليك والحلول الدعائية في جدة</title>
+    <meta name="description" content="شريك التصنيع المباشر في جدة والمملكة لتشكيل الأكريليك وقص الليزر، اللوحات الإعلانية، البوثات، والحلول الدعائية المتكاملة بأسعار الجملة.">
+
+    <!-- Google Fonts: IBM Plex Sans Arabic & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Tailwind Custom Theme Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"IBM Plex Sans Arabic"', 'sans-serif'],
+                        latin: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        obsidian: '#090B0F',
+                        charcoal: '#11151D',
+                        alabaster: '#F8F9FA',
+                        copper: {
+                            DEFAULT: '#D97706',
+                            light: '#E58A1E',
+                            bright: '#F59E0B',
+                            dark: '#B45309',
+                        }
+                    },
+                    backgroundImage: {
+                        'copper-gradient': 'linear-gradient(135deg, #D97706 0%, #F59E0B 50%, #B45309 100%)',
+                        'dark-grid': 'linear-gradient(to right, rgba(255,255,255,0.04) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.04) 1px, transparent 1px)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Architectural Grid Texture */
+        .bg-grid-pattern {
+            background-size: 48px 48px;
+        }
+        /* Smooth Reveal Animations */
+        .reveal {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        /* Highlight Pulse for RFQ Form */
+        @keyframes highlightRing {
+            0% { box-shadow: 0 0 0 0 rgba(217, 119, 6, 0.55); }
+            70% { box-shadow: 0 0 0 14px rgba(217, 119, 6, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(217, 119, 6, 0); }
+        }
+        .rfq-highlight {
+            animation: highlightRing 1.4s ease-out;
+            border-color: #D97706 !important;
+        }
+        /* Animated Circular WhatsApp Button: Staggered Sonar Rings & Periodic Wobble */
+        @keyframes waPulse {
+            0% {
+                transform: scale(1);
+                opacity: 0.7;
+            }
+            100% {
+                transform: scale(1.85);
+                opacity: 0;
+            }
+        }
+        @keyframes waWobble {
+            0%, 72%, 100% { transform: rotate(0deg) scale(1); }
+            76% { transform: rotate(-14deg) scale(1.08); }
+            81% { transform: rotate(14deg) scale(1.08); }
+            86% { transform: rotate(-10deg) scale(1.05); }
+            91% { transform: rotate(8deg) scale(1.03); }
+            95% { transform: rotate(-4deg) scale(1.01); }
+        }
+        .wa-sonar-1 {
+            animation: waPulse 2.4s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+        }
+        .wa-sonar-2 {
+            animation: waPulse 2.4s cubic-bezier(0.215, 0.61, 0.355, 1) infinite 1.2s;
+        }
+        .wa-icon-wobble {
+            animation: waWobble 3.5s ease-in-out infinite;
+        }
+        @keyframes badgePop {
+            0%, 80%, 100% { transform: scale(1); }
+            88% { transform: scale(1.18); }
+            94% { transform: scale(0.95); }
+        }
+        .wa-badge-pop {
+            animation: badgePop 3s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body class="bg-obsidian text-slate-100 font-sans antialiased selection:bg-copper selection:text-white overflow-x-hidden">
+
+    <!-- ==================== 1. TOP UTILITY BAR & STICKY GLASSMORPHIC NAVBAR ==================== -->
+    <div class="bg-[#050608] border-b border-white/[0.08] text-xs text-slate-400 hidden md:block">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-10 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-copper-bright"></span>
+                <span>جدة، المملكة العربية السعودية • توريد مباشر من المصنع للشركات ومحلات الجملة</span>
+            </div>
+            <div class="flex items-center gap-6 font-latin">
+                <a href="tel:0535080892" dir="ltr" class="hover:text-copper-light transition-colors flex items-center gap-1.5">
+                    <svg class="w-3.5 h-3.5 text-copper-light" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                    <span>0535080892</span>
+                </a>
+                <a href="mailto:scopx.ksa@gmail.com" class="hover:text-copper-light transition-colors flex items-center gap-1.5">
+                    <svg class="w-3.5 h-3.5 text-copper-light" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                    <span>scopx.ksa@gmail.com</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <header class="sticky top-0 z-50 bg-obsidian/85 backdrop-blur-xl border-b border-white/[0.08]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Scope X Target Emblem Brand Logo -->
+                <a href="#home" class="flex items-center gap-3.5 group">
+                    <div class="w-12 h-12 rounded-xl bg-charcoal border border-white/15 flex items-center justify-center relative overflow-hidden group-hover:border-[#F97316]/60 transition-colors p-1.5">
+                        <svg class="w-full h-full" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Scope X Logo">
+                            <!-- White Target Ring -->
+                            <circle cx="50" cy="50" r="34" stroke="#FFFFFF" stroke-width="7.5"/>
+                            <!-- Bold White X (Top-Left to Bottom-Right) -->
+                            <path d="M33 33L67 67" stroke="#FFFFFF" stroke-width="11" stroke-linecap="butt"/>
+                            <!-- Vibrant Orange Upward-Right Diagonal Slash -->
+                            <path d="M29 68L68 31" stroke="#F97316" stroke-width="10.5" stroke-linecap="round"/>
+                            <!-- 4 Rounded Orange Crosshair Ticks -->
+                            <rect x="45.5" y="4" width="9" height="19" rx="4.5" fill="#F97316"/>
+                            <rect x="45.5" y="77" width="9" height="19" rx="4.5" fill="#F97316"/>
+                            <rect x="4" y="45.5" width="19" height="9" rx="4.5" fill="#F97316"/>
+                            <rect x="77" y="45.5" width="19" height="9" rx="4.5" fill="#F97316"/>
+                        </svg>
+                    </div>
+                    <div class="flex flex-col">
+                        <div class="flex items-baseline gap-2">
+                            <span class="text-lg font-bold text-white tracking-tight">سكوب إكس</span>
+                            <span class="font-latin text-xs font-extrabold text-copper-light tracking-[0.18em] uppercase">SCOPE X</span>
+                        </div>
+                        <span class="text-[11px] text-slate-400 font-medium">للتصنيع والدعاية والإعلان</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-300">
+                    <a href="#home" class="hover:text-white transition-colors">الرئيسية</a>
+                    <a href="#capabilities" class="hover:text-white transition-colors">قدرات المصنع</a>
+                    <a href="#sectors" class="hover:text-white transition-colors">القطاعات</a>
+                    <a href="#catalog" class="hover:text-white transition-colors">معرض التصنيع</a>
+                    <a href="#workflow" class="hover:text-white transition-colors">منهجية التنفيذ</a>
+                    <a href="#rfq" class="hover:text-white transition-colors">طلب عرض سعر</a>
+                </nav>
+
+                <!-- Desktop CTA & Mobile Menu Toggle -->
+                <div class="flex items-center gap-3">
+                    <a href="#rfq" class="hidden sm:inline-flex items-center gap-2 bg-copper-gradient hover:brightness-110 text-white px-5 py-2.5 rounded-xl text-sm font-semibold shadow-lg shadow-copper/20 transition-all">
+                        <span>اطلب تسعيرة جملة</span>
+                        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M10 19l-7-7m0 0l7-7m-7 7h18"/></svg>
+                    </a>
+                    <button id="mobile-menu-btn" type="button" aria-label="فتح القائمة" class="lg:hidden p-2.5 rounded-xl bg-charcoal border border-white/10 text-slate-200 hover:border-copper/50 transition-colors">
+                        <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-charcoal border-t border-white/10 px-4 pt-3 pb-6 space-y-1.5">
+            <a href="#home" class="mobile-link block px-4 py-3 rounded-xl text-sm font-medium text-slate-200 hover:bg-white/5">الرئيسية</a>
+            <a href="#capabilities" class="mobile-link block px-4 py-3 rounded-xl text-sm font-medium text-slate-200 hover:bg-white/5">قدرات المصنع وخطوط الإنتاج</a>
+            <a href="#sectors" class="mobile-link block px-4 py-3 rounded-xl text-sm font-medium text-slate-200 hover:bg-white/5">القطاعات التي نخدمها</a>
+            <a href="#catalog" class="mobile-link block px-4 py-3 rounded-xl text-sm font-medium text-slate-200 hover:bg-white/5">معرض منتجات التصنيع</a>
+            <a href="#workflow" class="mobile-link block px-4 py-3 rounded-xl text-sm font-medium text-slate-200 hover:bg-white/5">منهجية التنفيذ</a>
+            <a href="#rfq" class="mobile-link block px-4 py-3 rounded-xl text-sm font-semibold text-copper-bright bg-copper/10 border border-copper/20">طلب عرض سعر فوري</a>
+        </div>
+    </header>
+
+    <!-- ==================== 2. CINEMATIC B2B HERO SECTION ==================== -->
+    <section id="home" class="relative min-h-[calc(100vh-5rem)] flex flex-col justify-between bg-obsidian overflow-hidden">
+        <!-- High-Res Industrial Background with Dark Architectural Overlay -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=1920&q=80"
+                 onerror="this.src='https://placehold.co/1920x1080/090B0F/1E293B?text=Scope+X+Industrial+Facility'"
+                 alt="تصنيع وقص ليزر CNC في مصنع سكوب إكس جدة"
+                 class="w-full h-full object-cover opacity-30 scale-105">
+            <div class="absolute inset-0 bg-gradient-to-b from-obsidian/90 via-obsidian/75 to-obsidian"></div>
+            <div class="absolute inset-0 bg-dark-grid bg-grid-pattern opacity-60"></div>
+            <div class="absolute top-1/4 right-1/4 w-[480px] h-[480px] bg-copper/10 rounded-full blur-[120px] pointer-events-none"></div>
+        </div>
+
+        <!-- Hero Main Content -->
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-12 lg:pt-24 lg:pb-16 w-full flex-1 flex items-center">
+            <div class="max-w-3xl space-y-7">
+                <!-- Eyebrow Badge -->
+                <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-white/[0.04] border border-white/10 backdrop-blur-md">
+                    <span class="w-2 h-2 rounded-full bg-copper-bright animate-pulse"></span>
+                    <span class="text-xs sm:text-sm font-medium text-slate-200 tracking-wide">مصنع وشركة تنفيذ متكاملة في جدة • <span class="font-latin text-copper-light font-bold">B2B</span></span>
+                </div>
+
+                <!-- Headline -->
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-[1.2] tracking-tight">
+                    دقة التصنيع..
+                    <span class="block text-transparent bg-clip-text bg-copper-gradient mt-1">وفخامة الهوية لعلامتك التجارية</span>
+                </h1>
+
+                <!-- Subheadline -->
+                <p class="text-base sm:text-lg text-slate-300 leading-relaxed font-light max-w-2xl">
+                    شريك التصنيع المباشر لمحلات الحلويات، تجار الجملة، والشركات في جدة والمملكة. متخصصون في تشكيل الأكريليك وقص الليزر، اللوحات الإعلانية، البوثات، والحلول الدعائية المتكاملة.
+                </p>
+
+                <!-- Action Buttons -->
+                <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
+                    <a href="#rfq" class="inline-flex items-center justify-center gap-2.5 bg-copper-gradient hover:brightness-110 text-white px-7 py-4 rounded-xl text-sm sm:text-base font-semibold shadow-xl shadow-copper/20 transition-all hover:-translate-y-0.5">
+                        <span>اطلب عرض سعر للمشاريع والجملة</span>
+                        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M10 19l-7-7m0 0l7-7m-7 7h18"/></svg>
+                    </a>
+                    <a href="#capabilities" class="inline-flex items-center justify-center gap-2 bg-white/[0.05] hover:bg-white/[0.1] border border-white/15 text-white px-7 py-4 rounded-xl text-sm sm:text-base font-medium backdrop-blur-md transition-all">
+                        <span>تصفح خطوط الإنتاج</span>
+                    </a>
+                    <a href="https://wa.me/966535080892?text=السلام%20عليكم%20مصنع%20سكوب%20إكس،%20أرغب%20في%20الاستفسار%20عن%20التصنيع%20والجملة" target="_blank" rel="noopener noreferrer"
+                       class="inline-flex items-center justify-center gap-2 text-emerald-400 hover:text-emerald-300 px-4 py-3 rounded-xl text-sm font-medium transition-colors">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+                        <span>واتساب مباشر</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Integrated Executive Stats Strip -->
+        <div class="relative z-10 border-t border-white/[0.08] bg-charcoal/70 backdrop-blur-md">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+                <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 divide-y sm:divide-y-0 lg:divide-x lg:divide-x-reverse divide-white/[0.08]">
+                    <div class="pt-4 sm:pt-0 lg:px-6 first:lg:pr-0">
+                        <div class="font-latin text-3xl sm:text-4xl font-extrabold text-white flex items-baseline gap-1" dir="ltr">
+                            <span class="text-copper-light">+</span><span class="counter" data-target="25">0</span>
+                        </div>
+                        <p class="text-xs sm:text-sm text-slate-400 mt-1.5">شريك توريد شهري مستمر (محلات وشركات)</p>
+                    </div>
+                    <div class="pt-4 sm:pt-0 lg:px-6">
+                        <div class="font-latin text-3xl sm:text-4xl font-extrabold text-white flex items-baseline gap-1" dir="ltr">
+                            <span class="text-copper-light">+</span><span class="counter" data-target="18500">0</span>
+                        </div>
+                        <p class="text-xs sm:text-sm text-slate-400 mt-1.5">قطعة أكريليك ومجسم تم تصنيعها</p>
+                    </div>
+                    <div class="pt-4 sm:pt-0 lg:px-6">
+                        <div class="font-latin text-3xl sm:text-4xl font-extrabold text-white flex items-baseline gap-1.5">
+                            <span>0.01</span><span class="text-base font-sans font-semibold text-copper-light">مم</span>
+                        </div>
+                        <p class="text-xs sm:text-sm text-slate-400 mt-1.5">دقة قص الليزر والـ CNC</p>
+                    </div>
+                    <div class="pt-4 sm:pt-0 lg:px-6">
+                        <div class="font-latin text-3xl sm:text-4xl font-extrabold text-white flex items-baseline gap-1" dir="ltr">
+                            <span class="counter" data-target="100">0</span><span class="text-copper-light">%</span>
+                        </div>
+                        <p class="text-xs sm:text-sm text-slate-400 mt-1.5">تصنيع مباشر في مصنعنا بجدة</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 3. INDUSTRIAL CAPABILITIES BENTO GRID (LIGHT SECTION) ==================== -->
+    <section id="capabilities" class="py-20 lg:py-28 bg-alabaster text-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-14 reveal">
+                <div class="max-w-2xl space-y-3">
+                    <span class="text-xs font-bold uppercase tracking-widest text-copper-dark">قدرات المصنع وخطوط الإنتاج</span>
+                    <h2 class="text-3xl sm:text-4xl font-bold text-slate-900 leading-tight">من المصنع مباشرة.. جودة تصنيع فائقة وتكلفة جملة حقيقية</h2>
+                </div>
+                <p class="text-slate-600 text-sm sm:text-base max-w-md leading-relaxed">
+                    التعامل المباشر مع مصنعنا في جدة يعني إلغاء الوسطاء، التحكم الكامل في الخامات والمقاسات، وسرعة التنفيذ للكميات التجارية.
+                </p>
+            </div>
+
+            <!-- Asymmetric Bento Grid (5 Cards) -->
+            <div class="grid grid-cols-1 md:grid-cols-6 gap-6">
+                
+                <!-- Card 1: Main Flagship Line (Acrylic Fabrication - Spans 4 cols) -->
+                <div class="md:col-span-4 group relative rounded-2xl overflow-hidden bg-obsidian text-white min-h-[360px] flex flex-col justify-end p-7 sm:p-9 border border-slate-200 shadow-sm reveal">
+                    <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1200&q=80"
+                         onerror="this.src='https://placehold.co/1200x700/11151D/D97706?text=Acrylic+Fabrication'"
+                         alt="تصنيع وتشكيل الأكريليك"
+                         class="absolute inset-0 w-full h-full object-cover opacity-50 group-hover:scale-105 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/60 to-transparent"></div>
+                    <div class="relative z-10 space-y-4">
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 rounded-lg bg-copper/90 text-white text-[11px] font-semibold">الخط الرئيسي</span>
+                            <span class="px-3 py-1 rounded-lg bg-white/10 backdrop-blur-md border border-white/15 text-slate-200 text-[11px]">أكريليك صب 2-20 مم</span>
+                            <span class="px-3 py-1 rounded-lg bg-white/10 backdrop-blur-md border border-white/15 text-slate-200 text-[11px]">ثني حراري</span>
+                            <span class="px-3 py-1 rounded-lg bg-white/10 backdrop-blur-md border border-white/15 text-slate-200 text-[11px]">أسعار جملة</span>
+                        </div>
+                        <h3 class="text-2xl sm:text-3xl font-bold">تصنيع وتشكيل الأكريليك وقص الليزر</h3>
+                        <p class="text-sm text-slate-300 max-w-xl leading-relaxed">
+                            تصنيع دواليب العرض بأقفال وعجل، ستاندات العرض المدرجة، علب وصواني الحلويات الشفافة والملونة، وحوامل الجوالات بكميات الجملة وتفصيل المقاسات الخاصة.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 2: Signage & Cladding (Spans 2 cols) -->
+                <div class="md:col-span-2 group relative rounded-2xl overflow-hidden bg-obsidian text-white min-h-[360px] flex flex-col justify-end p-7 border border-slate-200 shadow-sm reveal">
+                    <img src="https://images.unsplash.com/photo-1563906267088-b029e7101114?auto=format&fit=crop&w=800&q=80"
+                         onerror="this.src='https://placehold.co/800x700/11151D/D97706?text=3D+Signage'"
+                         alt="اللوحات الإعلانية والكلادينج"
+                         class="absolute inset-0 w-full h-full object-cover opacity-50 group-hover:scale-105 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/70 to-transparent"></div>
+                    <div class="relative z-10 space-y-3">
+                        <div class="flex flex-wrap gap-1.5">
+                            <span class="px-2.5 py-1 rounded-lg bg-white/10 backdrop-blur-md border border-white/15 text-copper-bright text-[11px]">LED & نيون</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-white/10 backdrop-blur-md border border-white/15 text-slate-200 text-[11px]">زنكور وستيل</span>
+                        </div>
+                        <h3 class="text-xl font-bold">اللوحات الإعلانية والكلادينج</h3>
+                        <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                            أحرف بارزة مضيئة، واجهات كلادينج للمحلات والشركات، ولوحات النيون العصرية.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 3: Exhibitions & Booths (Spans 2 cols) -->
+                <div class="md:col-span-2 group rounded-2xl bg-white border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col reveal">
+                    <div class="h-44 overflow-hidden relative bg-slate-900">
+                        <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=80"
+                             onerror="this.src='https://placehold.co/800x500/11151D/D97706?text=Exhibition+Booths'"
+                             alt="تجهيز المعارض والبوثات"
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+                        <div class="space-y-2">
+                            <span class="text-[11px] font-bold text-copper-dark">معارض ومؤتمرات</span>
+                            <h3 class="text-lg font-bold text-slate-900">تجهيز المعارض والبوثات</h3>
+                            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                                تصميم وتنفيذ وتركيب البوثات الخشبية والأجنحة (بارتشن) للفعاليات والمؤتمرات في جدة.
+                            </p>
+                        </div>
+                        <div class="pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-semibold text-slate-500">
+                            <span>تصميم 3D + تنفيذ</span>
+                            <button onclick="selectProductForQuote('تجهيز المعارض وتصنيع البوثات')" class="text-copper-dark hover:underline">اطلب تسعيرة ←</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4: Commercial Printing (Spans 2 cols) -->
+                <div class="md:col-span-2 group rounded-2xl bg-white border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col reveal">
+                    <div class="h-44 overflow-hidden relative bg-slate-900">
+                        <img src="https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?auto=format&fit=crop&w=800&q=80"
+                             onerror="this.src='https://placehold.co/800x500/11151D/D97706?text=Commercial+Printing'"
+                             alt="المطبوعات التجارية أوفست وديجيتال"
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+                        <div class="space-y-2">
+                            <span class="text-[11px] font-bold text-copper-dark">أوفست وديجيتال</span>
+                            <h3 class="text-lg font-bold text-slate-900">المطبوعات التجارية الشاملة</h3>
+                            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                                مطبوعات الكميات الكبيرة والطباعة الداخلية والخارجية: رول أب، استيكر، كانفس، أكياس ورقية، ومنيوهات.
+                            </p>
+                        </div>
+                        <div class="pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-semibold text-slate-500">
+                            <span>جودة ألوان عالية</span>
+                            <button onclick="selectProductForQuote('المطبوعات التجارية (أوفست وديجيتال)')" class="text-copper-dark hover:underline">اطلب تسعيرة ←</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 5: Promotional Gifts & Apparel (Spans 2 cols) -->
+                <div class="md:col-span-2 group rounded-2xl bg-white border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col reveal">
+                    <div class="h-44 overflow-hidden relative bg-slate-900">
+                        <img src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?auto=format&fit=crop&w=800&q=80"
+                             onerror="this.src='https://placehold.co/800x500/11151D/D97706?text=Corporate+Gifts'"
+                             alt="الهدايا الدعائية والملابس"
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+                        <div class="space-y-2">
+                            <span class="text-[11px] font-bold text-copper-dark">هوية الشركات</span>
+                            <h3 class="text-lg font-bold text-slate-900">الهدايا الدعائية والملابس</h3>
+                            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                                دروع تكريم، تيشيرتات ويونيفورم بالتطريز والطباعة الحرارية، مجات، فلاشات، ونوت بوك مطبوع.
+                            </p>
+                        </div>
+                        <div class="pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-semibold text-slate-500">
+                            <span>طباعة وتطريز</span>
+                            <button onclick="selectProductForQuote('الهدايا الدعائية والدروع والملابس')" class="text-copper-dark hover:underline">اطلب تسعيرة ←</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 4. SECTORS WE SERVE (DARK ARCHITECTURAL SECTION) ==================== -->
+    <section id="sectors" class="py-20 lg:py-28 bg-obsidian relative border-y border-white/[0.08]">
+        <div class="absolute inset-0 bg-dark-grid bg-grid-pattern opacity-40 pointer-events-none"></div>
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16 space-y-3 reveal">
+                <span class="text-xs font-bold uppercase tracking-widest text-copper-light">القطاعات التي نخدمها</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-white">حلول تنفيذية مصممة خصيصاً لطبيعة نشاطك</h2>
+                <p class="text-slate-400 text-sm sm:text-base">نخدم طيفاً واسعاً من الأنشطة التجارية في جدة والمملكة بمنتجات عملية ترفع قيمة العلامة التجارية.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Sector 1 -->
+                <div class="bg-charcoal border border-white/[0.08] hover:border-copper/50 rounded-2xl p-7 transition-all group reveal">
+                    <div class="w-12 h-12 rounded-xl bg-copper/10 border border-copper/20 text-copper-bright flex items-center justify-center mb-6 group-hover:bg-copper group-hover:text-white transition-colors">
+                        <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M21 15.546c-.523 0-1.046.151-1.5.454a2.704 2.704 0 01-3 0 2.704 2.704 0 00-3 0 2.704 2.704 0 01-3 0 2.704 2.704 0 00-3 0 2.704 2.704 0 01-3 0 2.701 2.701 0 00-1.5-.454M9 6v2m3-2v2m3-2v2M9 3h.01M12 3h.01M15 3h.01M21 21v-7a2 2 0 00-2-2H5a2 2 0 00-2 2v7h18zm-3-9v-2a2 2 0 00-2-2H8a2 2 0 00-2 2v2h12z"/></svg>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-3">محلات الحلويات والكافيهات</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        علب وصواني أكريليك شفافة وملونة، ستاندات عرض للمخبوزات والتمور، منيوهات وأكياس مطبوعة بشعار المحل.
+                    </p>
+                </div>
+
+                <!-- Sector 2 -->
+                <div class="bg-charcoal border border-white/[0.08] hover:border-copper/50 rounded-2xl p-7 transition-all group reveal">
+                    <div class="w-12 h-12 rounded-xl bg-copper/10 border border-copper/20 text-copper-bright flex items-center justify-center mb-6 group-hover:bg-copper group-hover:text-white transition-colors">
+                        <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-3">محلات الجملة والتجزئة</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        دواليب عرض بعجل وأقفال، ستاندات عرض متعددة الأدوار، وحوامل جوالات وإكسسوارات بكميات جملة.
+                    </p>
+                </div>
+
+                <!-- Sector 3 -->
+                <div class="bg-charcoal border border-white/[0.08] hover:border-copper/50 rounded-2xl p-7 transition-all group reveal">
+                    <div class="w-12 h-12 rounded-xl bg-copper/10 border border-copper/20 text-copper-bright flex items-center justify-center mb-6 group-hover:bg-copper group-hover:text-white transition-colors">
+                        <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-3">الشركات والمؤسسات الكبرى</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        هويات بصرية متكاملة، لوحات واجهات كلادينج وأحرف بارزة، دروع تكريم، وهدايا دعائية ومكتبية.
+                    </p>
+                </div>
+
+                <!-- Sector 4 -->
+                <div class="bg-charcoal border border-white/[0.08] hover:border-copper/50 rounded-2xl p-7 transition-all group reveal">
+                    <div class="w-12 h-12 rounded-xl bg-copper/10 border border-copper/20 text-copper-bright flex items-center justify-center mb-6 group-hover:bg-copper group-hover:text-white transition-colors">
+                        <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-3">المعارض والفعاليات</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        تصنيع وتركيب البوثات الخشبية والأجنحة، تأجير الشاشات والخدمات التقنية، واللوحات الإرشادية.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 5. INTERACTIVE PRODUCT & EXECUTION CATALOG (LIGHT SECTION) ==================== -->
+    <section id="catalog" class="py-20 lg:py-28 bg-alabaster text-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-10 space-y-3 reveal">
+                <span class="text-xs font-bold uppercase tracking-widest text-copper-dark">معرض منتجات التصنيع</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-slate-900">نماذج من خطوط الإنتاج والتنفيذ</h2>
+                <p class="text-slate-600 text-sm sm:text-base">جميع المنتجات متاحة للتصنيع حسب المقاس والكمية المطلوبة مع أسعار تفضيلية لطلبات الجملة.</p>
+            </div>
+
+            <!-- Category Filter Tabs -->
+            <div class="flex flex-wrap justify-center gap-2.5 mb-12" id="catalog-filters">
+                <button data-filter="all" class="filter-btn active px-5 py-2.5 rounded-xl text-sm font-semibold bg-obsidian text-white shadow-sm transition-all">الكل</button>
+                <button data-filter="acrylic" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:border-obsidian transition-all">الأكريليك والستاندات</button>
+                <button data-filter="sweets" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:border-obsidian transition-all">علب الحلويات والضيافة</button>
+                <button data-filter="signage" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:border-obsidian transition-all">اللوحات والديكور</button>
+                <button data-filter="events" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:border-obsidian transition-all">المعارض والهدايا</button>
+            </div>
+
+            <!-- 8 Premium Product Cards Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6" id="catalog-grid">
+                
+                <!-- 1. Acrylic Display Cabinets -->
+                <div class="product-card bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all flex flex-col group" data-category="acrylic">
+                    <div class="h-48 overflow-hidden relative bg-slate-900">
+                        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=700&q=80"
+                             onerror="this.src='https://placehold.co/700x500/11151D/D97706?text=Display+Cabinets'"
+                             alt="دواليب عرض أكريليك بأقفال وعجل"
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <span class="absolute top-3 right-3 px-2.5 py-1 rounded-lg bg-obsidian/85 backdrop-blur-md text-copper-bright text-[11px] font-semibold">تصنيع حسب المقاس</span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col">
+                        <h3 class="text-base font-bold text-slate-900 mb-2">دواليب عرض أكريليك بأقفال وعجل</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed mb-5 flex-1">دواليب عرض رأسية شفافة عالية التحمل مزودة بقفل أمان وعجلات حركة لمتاجر الجملة والتجزئة.</p>
+                        <button onclick="selectProductForQuote('دواليب عرض أكريليك بأقفال وعجل')" class="w-full py-2.5 px-4 rounded-xl bg-slate-900 hover:bg-copper text-white text-xs font-semibold transition-colors">
+                            اطلب تسعيرة لهذا المنتج
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 2. 4-Tier Stepped Display Stand -->
+                <div class="product-card bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all flex flex-col group" data-category="acrylic">
+                    <div class="h-48 overflow-hidden relative bg-slate-900">
+                        <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=700&q=80"
+                             onerror="this.src='https://placehold.co/700x500/11151D/D97706?text=Stepped+Stand'"
+                             alt="ستاند عرض مدرج 4 أدوار"
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <span class="absolute top-3 right-3 px-2.5 py-1 rounded-lg bg-obsidian/85 backdrop-blur-md text-copper-bright text-[11px] font-semibold">توريد كميات جملة</span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col">
+                        <h3 class="text-base font-bold text-slate-900 mb-2">ستاند عرض مدرج 4 أدوار</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed mb-5 flex-1">ستاندات عرض شفافة متعددة المستويات لعرض العطور، مستحضرات التجميل، والمنتجات على الكاونتر.</p>
+                        <button onclick="selectProductForQuote('ستاند عرض مدرج 4 أدوار')" class="w-full py-2.5 px-4 rounded-xl bg-slate-900 hover:bg-copper text-white text-xs font-semibold transition-colors">
+                            اطلب تسعيرة لهذا المنتج
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 3. Acrylic Phone Stands -->
+                <div class="product-card bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all flex flex-col group" data-category="acrylic">
+                    <div class="h-48 overflow-hidden relative bg-slate-900">
+                        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=700&q=80"
+                             onerror="this.src='https://placehold.co/700x500/11151D/D97706?text=Phone+Stands'"
+                             alt="حوامل جوالات أكريليك"
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <span class="absolute top-3 right-3 px-2.5 py-1 rounded-lg bg-obsidian/85 backdrop-blur-md text-copper-bright text-[11px] font-semibold">شفاف / أسود</span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col">
+                        <h3 class="text-base font-bold text-slate-900 mb-2">حوامل جوالات أكريليك (جملة)</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed mb-5 flex-1">حوامل جوالات بزوايا قابلة للتعديل من الأكريليك الشفاف والأسود لمحلات الاتصالات والمكاتب.</p>
+                        <button onclick="selectProductForQuote('حوامل جوالات أكريليك (جملة)')" class="w-full py-2.5 px-4 rounded-xl bg-slate-900 hover:bg-copper text-white text-xs font-semibold transition-colors">
+                            اطلب تسعيرة لهذا المنتج
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 4. Sweets & Hospitality Boxes -->
+                <div class="product-card bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all flex flex-col group" data-category="sweets">
+                    <div class="h-48 overflow-hidden relative bg-slate-900">
+                        <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=700&q=80"
+                             onerror="this.src='https://placehold.co/700x500/11151D/D97706?text=Sweets+Boxes'"
+                             alt="علب وصواني ضيافة للحلويات"
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <span class="absolute top-3 right-3 px-2.5 py-1 rounded-lg bg-copper text-white text-[11px] font-semibold">توريد شهري</span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col">
+                        <h3 class="text-base font-bold text-slate-900 mb-2">علب وصواني ضيافة للحلويات</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed mb-5 flex-1">علب أكريليك بأغطية شفافة وصواني ضيافة بمقابض مدمجة لمحلات الشوكولاتة والحلويات والتمور.</p>
+                        <button onclick="selectProductForQuote('علب وصواني ضيافة للحلويات')" class="w-full py-2.5 px-4 rounded-xl bg-slate-900 hover:bg-copper text-white text-xs font-semibold transition-colors">
+                            اطلب تسعيرة لهذا المنتج
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 5. Gold Laser-Cut Decor Panels -->
+                <div class="product-card bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all flex flex-col group" data-category="signage">
+                    <div class="h-48 overflow-hidden relative bg-slate-900">
+                        <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=700&q=80"
+                             onerror="this.src='https://placehold.co/700x500/11151D/D97706?text=Gold+Laser+Decor'"
+                             alt="لوحات ديكور مقصوصة بالليزر ذهبي"
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <span class="absolute top-3 right-3 px-2.5 py-1 rounded-lg bg-obsidian/85 backdrop-blur-md text-copper-bright text-[11px] font-semibold">أكريليك ذهبي / مرايا</span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col">
+                        <h3 class="text-base font-bold text-slate-900 mb-2">لوحات ديكور مقصوصة بالليزر ذهبي</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed mb-5 flex-1">زخارف ولوحات جدارية فاخرة من الأكريليك الذهبي والأبيض للديكورات الداخلية والفنادق والمجالس.</p>
+                        <button onclick="selectProductForQuote('لوحات ديكور مقصوصة بالليزر ذهبي')" class="w-full py-2.5 px-4 rounded-xl bg-slate-900 hover:bg-copper text-white text-xs font-semibold transition-colors">
+                            اطلب تسعيرة لهذا المنتج
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 6. 3D Letters & Neon Signage -->
+                <div class="product-card bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all flex flex-col group" data-category="signage">
+                    <div class="h-48 overflow-hidden relative bg-slate-900">
+                        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=700&q=80"
+                             onerror="this.src='https://placehold.co/700x500/11151D/D97706?text=3D+Letters+Neon'"
+                             alt="أحرف بارزة ولوحات نيون"
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <span class="absolute top-3 right-3 px-2.5 py-1 rounded-lg bg-obsidian/85 backdrop-blur-md text-copper-bright text-[11px] font-semibold">تصنيع وتركيب</span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col">
+                        <h3 class="text-base font-bold text-slate-900 mb-2">أحرف بارزة ولوحات نيون</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed mb-5 flex-1">واجهات كلادينج وأحرف بارزة (زنكور، ستيل، أكريليك) ولوحات نيون مضيئة للمطاعم والكافيهات.</p>
+                        <button onclick="selectProductForQuote('أحرف بارزة ولوحات نيون')" class="w-full py-2.5 px-4 rounded-xl bg-slate-900 hover:bg-copper text-white text-xs font-semibold transition-colors">
+                            اطلب تسعيرة لهذا المنتج
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 7. Wooden Exhibition Booths -->
+                <div class="product-card bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all flex flex-col group" data-category="events">
+                    <div class="h-48 overflow-hidden relative bg-slate-900">
+                        <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=700&q=80"
+                             onerror="this.src='https://placehold.co/700x500/11151D/D97706?text=Exhibition+Booth'"
+                             alt="بوثات معارض خشبية"
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <span class="absolute top-3 right-3 px-2.5 py-1 rounded-lg bg-obsidian/85 backdrop-blur-md text-copper-bright text-[11px] font-semibold">تجهيز فعاليات</span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col">
+                        <h3 class="text-base font-bold text-slate-900 mb-2">بوثات معارض خشبية وأجنحة</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed mb-5 flex-1">تصميم وتصنيع وتركيب البوثات الخشبية والبارتشن للمعارض والمؤتمرات والافتتاحات الرسمية.</p>
+                        <button onclick="selectProductForQuote('تجهيز المعارض وتصنيع البوثات')" class="w-full py-2.5 px-4 rounded-xl bg-slate-900 hover:bg-copper text-white text-xs font-semibold transition-colors">
+                            اطلب تسعيرة لهذا المنتج
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 8. Corporate Gifts & Awards -->
+                <div class="product-card bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all flex flex-col group" data-category="events">
+                    <div class="h-48 overflow-hidden relative bg-slate-900">
+                        <img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=700&q=80"
+                             onerror="this.src='https://placehold.co/700x500/11151D/D97706?text=Corporate+Gifts'"
+                             alt="باقة هدايا دعائية ودروع تكريم"
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <span class="absolute top-3 right-3 px-2.5 py-1 rounded-lg bg-obsidian/85 backdrop-blur-md text-copper-bright text-[11px] font-semibold">حفر وطباعة شعار</span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col">
+                        <h3 class="text-base font-bold text-slate-900 mb-2">دروع تكريم وباقات هدايا دعائية</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed mb-5 flex-1">دروع أكريليك فاخرة بقواعد سوداء، تيشيرتات، مجات، أقلام، ونوت بوك مطبوع بشعار شركتك.</p>
+                        <button onclick="selectProductForQuote('الهدايا الدعائية والدروع والملابس')" class="w-full py-2.5 px-4 rounded-xl bg-slate-900 hover:bg-copper text-white text-xs font-semibold transition-colors">
+                            اطلب تسعيرة لهذا المنتج
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 6. FACTORY WORKFLOW (DARK SECTION) ==================== -->
+    <section id="workflow" class="py-20 lg:py-28 bg-obsidian border-t border-white/[0.08]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16 space-y-3 reveal">
+                <span class="text-xs font-bold uppercase tracking-widest text-copper-light">منهجية التنفيذ</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-white">كيف ننفذ طلبك في مصنع سكوب إكس؟</h2>
+                <p class="text-slate-400 text-sm sm:text-base">خطوات واضحة ومنظمة تضمن لك الدقة في المقاس، الجودة في التقفيل، والالتزام التام بموعد التسليم.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-charcoal border border-white/[0.08] rounded-2xl p-7 relative overflow-hidden reveal">
+                    <span class="font-latin text-5xl font-extrabold text-white/[0.06] absolute top-4 left-5">01</span>
+                    <div class="w-10 h-10 rounded-lg bg-copper/15 border border-copper/30 text-copper-bright font-latin font-bold flex items-center justify-center mb-5">01</div>
+                    <h3 class="text-lg font-bold text-white mb-2">استلام المقاسات والتصميم</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">نستلم المقاسات أو الصورة المطلوبة ونجهز لك عرض سعر جملة واضحاً وتصوراً فنياً دقيقاً.</p>
+                </div>
+
+                <div class="bg-charcoal border border-white/[0.08] rounded-2xl p-7 relative overflow-hidden reveal">
+                    <span class="font-latin text-5xl font-extrabold text-white/[0.06] absolute top-4 left-5">02</span>
+                    <div class="w-10 h-10 rounded-lg bg-copper/15 border border-copper/30 text-copper-bright font-latin font-bold flex items-center justify-center mb-5">02</div>
+                    <h3 class="text-lg font-bold text-white mb-2">اعتماد الخامة والعينة</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">نحدد سمك ولون الأكريليك أو خامة الطباعة ونعتمد العينة قبل بدء الإنتاج الكمي.</p>
+                </div>
+
+                <div class="bg-charcoal border border-white/[0.08] rounded-2xl p-7 relative overflow-hidden reveal">
+                    <span class="font-latin text-5xl font-extrabold text-white/[0.06] absolute top-4 left-5">03</span>
+                    <div class="w-10 h-10 rounded-lg bg-copper/15 border border-copper/30 text-copper-bright font-latin font-bold flex items-center justify-center mb-5">03</div>
+                    <h3 class="text-lg font-bold text-white mb-2">التصنيع وقص الليزر</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">تنفيذ مباشر داخل مصنعنا في جدة على ماكينات الليزر والـ CNC بأعلى معايير الدقة.</p>
+                </div>
+
+                <div class="bg-charcoal border border-white/[0.08] rounded-2xl p-7 relative overflow-hidden reveal">
+                    <span class="font-latin text-5xl font-extrabold text-white/[0.06] absolute top-4 left-5">04</span>
+                    <div class="w-10 h-10 rounded-lg bg-copper/15 border border-copper/30 text-copper-bright font-latin font-bold flex items-center justify-center mb-5">04</div>
+                    <h3 class="text-lg font-bold text-white mb-2">الفحص والتوصيل السريع</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">فحص جودة التقفيل والتغليف الآمن ضد الخدش مع التوصيل داخل جدة والشحن لجميع مدن المملكة.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 7. DEDICATED B2B MONTHLY SUPPLY CALLOUT ==================== -->
+    <section class="py-12 bg-obsidian">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="relative rounded-3xl overflow-hidden bg-gradient-to-l from-charcoal via-[#17130E] to-charcoal border border-copper/30 p-8 sm:p-12 shadow-2xl reveal">
+                <div class="absolute top-0 left-0 w-72 h-72 bg-copper/15 rounded-full blur-3xl pointer-events-none"></div>
+                <div class="relative z-10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
+                    <div class="space-y-3 max-w-2xl">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-copper/20 text-copper-bright text-xs font-bold">
+                            <span>برنامج شركاء التوريد الشهري • B2B</span>
+                        </div>
+                        <h2 class="text-2xl sm:text-3xl font-bold text-white">عقود التوريد الشهري لمحلات الجملة والحلويات</h2>
+                        <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+                            احصل على أسعار جملة ثابتة، أولوية في خطوط الإنتاج، وجدول تسليم شهري منتظم لعلب الحلويات، الصواني، وستاندات العرض دون انقطاع لمخزون متجرك.
+                        </p>
+                    </div>
+                    <div class="shrink-0">
+                        <button onclick="selectProductForQuote('عقد توريد شهري لمحلات الجملة والحلويات')" class="inline-flex items-center gap-2.5 bg-copper-gradient hover:brightness-110 text-white px-7 py-4 rounded-xl text-sm sm:text-base font-semibold shadow-lg shadow-copper/25 transition-all">
+                            <span>اطلب عقد توريد شهري</span>
+                            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M10 19l-7-7m0 0l7-7m-7 7h18"/></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 8. EXECUTIVE RFQ & DIRECT CONTACT SECTION ==================== -->
+    <section id="rfq" class="py-20 lg:py-28 bg-alabaster text-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+                
+                <!-- Right Column: Direct Factory Contact Details & Trust Badges -->
+                <div class="lg:col-span-5 space-y-8 reveal">
+                    <div class="space-y-3">
+                        <span class="text-xs font-bold uppercase tracking-widest text-copper-dark">تواصل مباشر مع المصنع</span>
+                        <h2 class="text-3xl sm:text-4xl font-bold text-slate-900">اطلب عرض سعر فوري لمشروعك</h2>
+                        <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                            فريق المبيعات والتسعير في جدة جاهز للرد على استفساراتكم وتجهيز عروض الأسعار للكميات التجارية والمشاريع الخاصة.
+                        </p>
+                    </div>
+
+                    <!-- Contact Cards -->
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-4 p-4 rounded-2xl bg-white border border-slate-200">
+                            <div class="w-11 h-11 rounded-xl bg-obsidian text-copper-bright flex items-center justify-center shrink-0">
+                                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                            </div>
+                            <div>
+                                <h4 class="text-sm font-bold text-slate-900">موقع المصنع</h4>
+                                <p class="text-sm text-slate-600">جدة، المملكة العربية السعودية</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4 p-4 rounded-2xl bg-white border border-slate-200">
+                            <div class="w-11 h-11 rounded-xl bg-obsidian text-copper-bright flex items-center justify-center shrink-0">
+                                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                            </div>
+                            <div>
+                                <h4 class="text-sm font-bold text-slate-900">واتساب وهاتف المبيعات</h4>
+                                <a href="tel:0535080892" dir="ltr" class="font-latin text-sm font-bold text-copper-dark hover:underline">0535080892</a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4 p-4 rounded-2xl bg-white border border-slate-200">
+                            <div class="w-11 h-11 rounded-xl bg-obsidian text-copper-bright flex items-center justify-center shrink-0">
+                                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                            </div>
+                            <div>
+                                <h4 class="text-sm font-bold text-slate-900">البريد الإلكتروني</h4>
+                                <a href="mailto:scopx.ksa@gmail.com" class="font-latin text-sm text-slate-600 hover:text-copper-dark">scopx.ksa@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4 p-4 rounded-2xl bg-white border border-slate-200">
+                            <div class="w-11 h-11 rounded-xl bg-obsidian text-copper-bright flex items-center justify-center shrink-0">
+                                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                            </div>
+                            <div>
+                                <h4 class="text-sm font-bold text-slate-900">ساعات العمل</h4>
+                                <p class="text-sm text-slate-600">السبت – الخميس | 9:00 صباحاً – 6:00 مساءً</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Trust Badges -->
+                    <div class="grid grid-cols-3 gap-3 pt-2">
+                        <div class="p-3 rounded-xl bg-slate-100 border border-slate-200 text-center">
+                            <p class="text-xs font-bold text-slate-900">ضمان جودة الخامات</p>
+                        </div>
+                        <div class="p-3 rounded-xl bg-slate-100 border border-slate-200 text-center">
+                            <p class="text-xs font-bold text-slate-900">التزام بالمواعيد</p>
+                        </div>
+                        <div class="p-3 rounded-xl bg-slate-100 border border-slate-200 text-center">
+                            <p class="text-xs font-bold text-slate-900">أسعار مصنع مباشرة</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Left Column: B2B RFQ Form -->
+                <div class="lg:col-span-7 reveal">
+                    <div id="rfq-card" class="bg-white border border-slate-200 rounded-3xl p-6 sm:p-10 shadow-xl transition-all">
+                        <form id="rfq-form" class="space-y-5">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="client-name" class="block text-xs font-bold text-slate-700 mb-2">الاسم <span class="text-red-500">*</span></label>
+                                    <input type="text" id="client-name" name="name" required minlength="2" maxlength="120" placeholder="مثال: خالد الغامدي"
+                                           class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 focus:bg-white focus:border-copper focus:ring-2 focus:ring-copper/20 outline-none text-sm transition-all">
+                                </div>
+                                <div>
+                                    <label for="client-phone" class="block text-xs font-bold text-slate-700 mb-2">رقم التليفون / الواتساب <span class="text-red-500">*</span></label>
+                                    <input type="tel" id="client-phone" name="phone" required minlength="7" maxlength="25" placeholder="05xxxxxxxx" dir="ltr"
+                                           class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 focus:bg-white focus:border-copper focus:ring-2 focus:ring-copper/20 outline-none text-sm text-right font-latin transition-all">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="client-location" class="block text-xs font-bold text-slate-700 mb-2">المكان <span class="text-red-500">*</span></label>
+                                <select id="client-location" name="location" required
+                                        class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 focus:bg-white focus:border-copper focus:ring-2 focus:ring-copper/20 outline-none text-sm transition-all">
+                                    <option value="جدة" selected>جدة</option>
+                                    <option value="مكة المكرمة">مكة المكرمة</option>
+                                    <option value="الطائف">الطائف</option>
+                                    <option value="الرياض">الرياض</option>
+                                    <option value="الدمام / الخبر">الدمام / الخبر</option>
+                                    <option value="المدينة المنورة">المدينة المنورة</option>
+                                    <option value="القصيم">القصيم</option>
+                                    <option value="أبها / خميس مشيط">أبها / خميس مشيط</option>
+                                    <option value="مدينة أخرى داخل المملكة">مدينة أخرى داخل المملكة</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label for="order-details" class="block text-xs font-bold text-slate-700 mb-2">تفاصيل الطلب (اختياري)</label>
+                                <textarea id="order-details" name="details" rows="3" maxlength="2000" placeholder="اكتب المنتج المطلوب، الكمية، أو المقاسات إن وجدت (اختياري)..."
+                                          class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 focus:bg-white focus:border-copper focus:ring-2 focus:ring-copper/20 outline-none text-sm transition-all"></textarea>
+                            </div>
+
+                            <button type="submit" id="rfq-submit-btn" class="w-full py-4 px-6 rounded-xl bg-copper-gradient hover:brightness-110 text-white text-sm sm:text-base font-bold shadow-lg shadow-copper/20 transition-all flex items-center justify-center gap-2">
+                                <span id="rfq-btn-text">تجهيز عرض السعر وإرسال الطلب</span>
+                                <svg id="rfq-btn-spinner" class="hidden w-5 h-5 animate-spin text-white" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                                    <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                                    <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                                </svg>
+                            </button>
+                        </form>
+
+                        <!-- Confirmation State -->
+                        <div id="rfq-confirmation" class="hidden space-y-6">
+                            <div class="p-6 rounded-2xl bg-emerald-50 border border-emerald-200 text-center space-y-2">
+                                <div class="w-12 h-12 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto">
+                                    <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                                </div>
+                                <h3 class="text-lg font-bold text-emerald-950">تم تجهيز وتسجيل طلب عرض السعر بنجاح</h3>
+                                <p class="text-xs sm:text-sm text-emerald-800">اضغط على الزر بالأسفل لإرسال تفاصيل طلبك مباشرة إلى واتساب مصنع سكوب إكس في جدة.</p>
+                            </div>
+
+                            <div id="rfq-summary" class="p-5 rounded-2xl bg-slate-50 border border-slate-200 text-sm text-slate-700 space-y-2"></div>
+
+                            <textarea id="copy-buffer" class="sr-only" aria-hidden="true"></textarea>
+
+                            <div class="flex flex-col sm:flex-row gap-3">
+                                <a id="whatsapp-submit-link" href="#" target="_blank" rel="noopener noreferrer"
+                                   class="flex-1 py-3.5 px-6 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold flex items-center justify-center gap-2 shadow-md transition-colors">
+                                    <span>إرسال الطلب عبر واتساب الآن</span>
+                                </a>
+                                <button type="button" id="copy-summary-btn"
+                                        class="py-3.5 px-5 rounded-xl bg-slate-200 hover:bg-slate-300 text-slate-800 text-sm font-semibold transition-colors">
+                                    نسخ الملخص
+                                </button>
+                                <button type="button" id="new-rfq-btn"
+                                        class="py-3.5 px-5 rounded-xl border border-slate-300 hover:bg-slate-100 text-slate-700 text-sm font-semibold transition-colors">
+                                    طلب جديد
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 9. CORPORATE 4-COLUMN FOOTER ==================== -->
+    <footer class="bg-[#050608] text-slate-400 border-t border-white/[0.08] pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/[0.08]">
+                
+                <!-- Col 1: Brand -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-charcoal border border-white/15 flex items-center justify-center p-1.5 shrink-0">
+                            <svg class="w-full h-full" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Scope X Logo">
+                                <circle cx="50" cy="50" r="34" stroke="#FFFFFF" stroke-width="7.5"/>
+                                <path d="M33 33L67 67" stroke="#FFFFFF" stroke-width="11" stroke-linecap="butt"/>
+                                <path d="M29 68L68 31" stroke="#F97316" stroke-width="10.5" stroke-linecap="round"/>
+                                <rect x="45.5" y="4" width="9" height="19" rx="4.5" fill="#F97316"/>
+                                <rect x="45.5" y="77" width="9" height="19" rx="4.5" fill="#F97316"/>
+                                <rect x="4" y="45.5" width="19" height="9" rx="4.5" fill="#F97316"/>
+                                <rect x="77" y="45.5" width="19" height="9" rx="4.5" fill="#F97316"/>
+                            </svg>
+                        </div>
+                        <div class="flex items-baseline gap-2">
+                            <span class="text-xl font-bold text-white">سكوب إكس</span>
+                            <span class="font-latin text-xs font-extrabold text-copper-light tracking-widest">SCOPE X</span>
+                        </div>
+                    </div>
+                    <p class="text-sm leading-relaxed">
+                        مصنع وشركة تنفيذ متكاملة في جدة لتشكيل الأكريليك وقص الليزر، اللوحات الإعلانية، المعارض، والحلول الدعائية لقطاع الأعمال (B2B).
+                    </p>
+                </div>
+
+                <!-- Col 2: Quick Links -->
+                <div class="space-y-3">
+                    <h4 class="text-sm font-bold text-white">روابط سريعة</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#home" class="hover:text-copper-light transition-colors">الرئيسية</a></li>
+                        <li><a href="#capabilities" class="hover:text-copper-light transition-colors">قدرات المصنع</a></li>
+                        <li><a href="#sectors" class="hover:text-copper-light transition-colors">القطاعات التي نخدمها</a></li>
+                        <li><a href="#catalog" class="hover:text-copper-light transition-colors">معرض التصنيع</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Production Lines -->
+                <div class="space-y-3">
+                    <h4 class="text-sm font-bold text-white">خطوط الإنتاج</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#catalog" class="hover:text-copper-light transition-colors">تشكيل الأكريليك والستاندات</a></li>
+                        <li><a href="#catalog" class="hover:text-copper-light transition-colors">علب وصواني الحلويات</a></li>
+                        <li><a href="#capabilities" class="hover:text-copper-light transition-colors">اللوحات والكلادينج والنيون</a></li>
+                        <li><a href="#capabilities" class="hover:text-copper-light transition-colors">البوثات والمطبوعات والهدايا</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Contact -->
+                <div class="space-y-3">
+                    <h4 class="text-sm font-bold text-white">بيانات التواصل</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li>جدة، المملكة العربية السعودية</li>
+                        <li class="font-latin"><a href="tel:0535080892" dir="ltr" class="hover:text-white transition-colors">0535080892</a></li>
+                        <li class="font-latin"><a href="mailto:scopx.ksa@gmail.com" class="hover:text-white transition-colors">scopx.ksa@gmail.com</a></li>
+                        <li class="text-xs text-slate-500">السبت – الخميس: 9 ص – 6 م</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+                <p>© 2026 شركة سكوب إكس للدعاية والإعلان والتصنيع (Scope X) – جدة. جميع الحقوق محفوظة.</p>
+                <p>توريد وتصنيع مباشر لقطاع الأعمال في المملكة العربية السعودية</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Animated Circular Floating WhatsApp Button -->
+    <div class="fixed bottom-6 left-6 z-[9999] flex items-center group">
+        <!-- Hover Tooltip Pill (Desktop) -->
+        <div class="hidden md:flex items-center pointer-events-none opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300 mr-3 order-2 bg-charcoal/95 backdrop-blur-md text-white text-xs font-semibold px-4 py-2.5 rounded-full border border-white/15 shadow-xl whitespace-nowrap">
+            <span>تواصل معنا عبر واتساب</span>
+        </div>
+
+        <!-- Circular Button with Staggered Sonar Rings & Red Notification Badge -->
+        <a href="https://wa.me/966535080892?text=السلام%20عليكم%20مصنع%20سكوب%20إكس،%20أرغب%20في%20طلب%20تسعيرة" target="_blank" rel="noopener noreferrer"
+           aria-label="تواصل معنا عبر واتساب"
+           class="relative order-1 w-16 h-16 rounded-full flex items-center justify-center bg-gradient-to-tr from-[#128C7E] via-[#25D366] to-[#34E87A] text-white shadow-[0_10px_28px_rgba(37,211,102,0.45)] hover:scale-110 transition-transform duration-300">
+            <!-- Staggered Sonar Pulse Rings -->
+            <span class="wa-sonar-1 absolute inset-0 rounded-full pointer-events-none" style="background: rgba(37, 211, 102, 0.55);"></span>
+            <span class="wa-sonar-2 absolute inset-0 rounded-full pointer-events-none" style="background: rgba(37, 211, 102, 0.55);"></span>
+            <!-- Red Notification Badge -->
+            <span class="wa-badge-pop absolute -top-1 -right-1 z-20 w-6 h-6 rounded-full bg-red-600 border-2 border-[#090B0F] shadow-md flex items-center justify-center font-latin text-xs font-bold text-white leading-none">1</span>
+            <!-- Enlarged Crisp White WhatsApp Icon with Periodic Wobble -->
+            <svg class="relative z-10 w-10 h-10 wa-icon-wobble" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+            </svg>
+        </a>
+    </div>
+
+    <!-- External Configuration (Google Sheets + Firebase) -->
+    <script src="./config.js"></script>
+
+    <!-- ==================== INTERACTIVE JAVASCRIPT (FIREBASE + GOOGLE SHEETS + WHATSAPP) ==================== -->
+    <script type="module">
+        // Helper to escape HTML in summary output to prevent XSS
+        function escapeHtml(str) {
+            const div = document.createElement('div');
+            div.textContent = str;
+            return div.innerHTML;
+        }
+
+        // Lazy-initialize Firebase Firestore only when config is provided
+        let firestoreDb = null;
+        let firestoreModules = null;
+
+        async function saveToFirebaseFirestore(payload) {
+            const cfg = window.SCOPE_X_CONFIG && window.SCOPE_X_CONFIG.firebase;
+            if (!cfg || !cfg.apiKey || !cfg.projectId) {
+                return false;
+            }
+            try {
+                if (!firestoreDb) {
+                    const [{ initializeApp }, { getFirestore, collection, addDoc, serverTimestamp }] = await Promise.all([
+                        import('https://www.gstatic.com/firebasejs/11.1.0/firebase-app.js'),
+                        import('https://www.gstatic.com/firebasejs/11.1.0/firebase-firestore.js')
+                    ]);
+                    const app = initializeApp(cfg);
+                    firestoreDb = getFirestore(app);
+                    firestoreModules = { collection, addDoc, serverTimestamp };
+                }
+                const colName = (window.SCOPE_X_CONFIG && window.SCOPE_X_CONFIG.firestoreCollection) || 'submissions';
+                await firestoreModules.addDoc(firestoreModules.collection(firestoreDb, colName), {
+                    name: payload.name,
+                    phone: payload.phone,
+                    location: payload.location,
+                    details: payload.details,
+                    source: 'scope-x-web',
+                    status: 'جديد',
+                    createdAt: firestoreModules.serverTimestamp()
+                });
+                return true;
+            } catch (err) {
+                console.error('Firebase Firestore submission error:', err);
+                return false;
+            }
+        }
+
+        async function saveToGoogleSheets(rfqForm) {
+            const url = (window.SCOPE_X_CONFIG && window.SCOPE_X_CONFIG.googleSheetsWebAppUrl) || '';
+            if (!url || url === 'PUT_YOUR_APPS_SCRIPT_WEB_APP_URL_HERE') {
+                return false;
+            }
+            try {
+                const formData = new FormData(rfqForm);
+                await fetch(url, {
+                    method: 'POST',
+                    mode: 'no-cors',
+                    body: formData
+                });
+                return true;
+            } catch (err) {
+                console.error('Google Sheets submission error:', err);
+                return false;
+            }
+        }
+
+        // Expose selectProductForQuote globally for inline onclick handlers
+        window.selectProductForQuote = function(productName) {
+            const detailsEl = document.getElementById('order-details');
+            const rfqForm = document.getElementById('rfq-form');
+            const rfqConfirmation = document.getElementById('rfq-confirmation');
+            const rfqCard = document.getElementById('rfq-card');
+
+            rfqConfirmation.classList.add('hidden');
+            rfqForm.classList.remove('hidden');
+
+            detailsEl.value = `طلب تسعيرة بخصوص: ${productName}`;
+
+            document.getElementById('rfq').scrollIntoView({ behavior: 'smooth' });
+            rfqCard.classList.remove('rfq-highlight');
+            void rfqCard.offsetWidth;
+            rfqCard.classList.add('rfq-highlight');
+        };
+
+        document.addEventListener('DOMContentLoaded', () => {
+            // 1. Mobile Menu Toggle
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const mobileLinks = document.querySelectorAll('.mobile-link');
+
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+            });
+
+            // 2. Scroll Reveal & Animated Counters via IntersectionObserver
+            const revealObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        revealObserver.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.12 });
+
+            document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+            // Animate Executive Stat Counters
+            const counters = document.querySelectorAll('.counter');
+            const counterObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const el = entry.target;
+                        const target = parseInt(el.getAttribute('data-target'), 10);
+                        const duration = 1400;
+                        const startTime = performance.now();
+
+                        function updateCounter(now) {
+                            const progress = Math.min((now - startTime) / duration, 1);
+                            const eased = 1 - Math.pow(1 - progress, 3);
+                            const current = Math.floor(eased * target);
+                            el.textContent = current.toLocaleString('en-US');
+                            if (progress < 1) {
+                                requestAnimationFrame(updateCounter);
+                            } else {
+                                el.textContent = target.toLocaleString('en-US');
+                            }
+                        }
+                        requestAnimationFrame(updateCounter);
+                        counterObserver.unobserve(el);
+                    }
+                });
+            }, { threshold: 0.3 });
+
+            counters.forEach(c => counterObserver.observe(c));
+
+            // 3. Catalog Category Filtering
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const productCards = document.querySelectorAll('.product-card');
+
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    filterBtns.forEach(b => {
+                        b.classList.remove('bg-obsidian', 'text-white', 'shadow-sm');
+                        b.classList.add('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+                    });
+                    btn.classList.remove('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+                    btn.classList.add('bg-obsidian', 'text-white', 'shadow-sm');
+
+                    const filter = btn.getAttribute('data-filter');
+                    productCards.forEach(card => {
+                        if (filter === 'all' || card.getAttribute('data-category') === filter) {
+                            card.classList.remove('hidden');
+                        } else {
+                            card.classList.add('hidden');
+                        }
+                    });
+                });
+            });
+
+            // 4. B2B RFQ Form -> Firebase Firestore + Google Sheets + WhatsApp Integration
+            const rfqForm = document.getElementById('rfq-form');
+            const rfqConfirmation = document.getElementById('rfq-confirmation');
+            const rfqSummary = document.getElementById('rfq-summary');
+            const whatsappLink = document.getElementById('whatsapp-submit-link');
+            const copyBuffer = document.getElementById('copy-buffer');
+            const copyBtn = document.getElementById('copy-summary-btn');
+            const newRfqBtn = document.getElementById('new-rfq-btn');
+            const submitBtn = document.getElementById('rfq-submit-btn');
+            const btnText = document.getElementById('rfq-btn-text');
+            const btnSpinner = document.getElementById('rfq-btn-spinner');
+
+            rfqForm.addEventListener('submit', async (e) => {
+                e.preventDefault();
+                const name = document.getElementById('client-name').value.trim();
+                const phone = document.getElementById('client-phone').value.trim();
+                const location = document.getElementById('client-location').value.trim();
+                const details = document.getElementById('order-details').value.trim() || 'لا توجد تفاصيل إضافية';
+
+                // Show loading state
+                submitBtn.disabled = true;
+                btnText.textContent = 'جاري حفظ وتجهيز الطلب...';
+                btnSpinner.classList.remove('hidden');
+
+                // Submit in parallel to Firebase Firestore & Google Sheets
+                const [savedFirebase, savedSheets] = await Promise.all([
+                    saveToFirebaseFirestore({ name, phone, location, details }),
+                    saveToGoogleSheets(rfqForm)
+                ]);
+
+                if (!savedFirebase && !savedSheets) {
+                    await new Promise(resolve => setTimeout(resolve, 350));
+                }
+
+                const message =
+`السلام عليكم مصنع سكوب إكس (جدة)
+طلب عرض سعر جديد عبر الموقع:
+• الاسم: ${name}
+• رقم التليفون: ${phone}
+• المكان: ${location}
+• تفاصيل الطلب: ${details}`;
+
+                rfqSummary.innerHTML = `
+                    <p><strong class="text-slate-900">الاسم:</strong> ${escapeHtml(name)}</p>
+                    <p><strong class="text-slate-900">رقم التليفون:</strong> <span dir="ltr" class="font-latin">${escapeHtml(phone)}</span></p>
+                    <p><strong class="text-slate-900">المكان:</strong> ${escapeHtml(location)}</p>
+                    <p><strong class="text-slate-900">تفاصيل الطلب:</strong> ${escapeHtml(details)}</p>
+                `;
+
+                whatsappLink.href = `https://wa.me/966535080892?text=${encodeURIComponent(message)}`;
+                copyBuffer.value = message;
+
+                // Reset button and show confirmation
+                submitBtn.disabled = false;
+                btnText.textContent = 'تجهيز عرض السعر وإرسال الطلب';
+                btnSpinner.classList.add('hidden');
+                rfqForm.classList.add('hidden');
+                rfqConfirmation.classList.remove('hidden');
+            });
+
+            copyBtn.addEventListener('click', async () => {
+                try {
+                    if (navigator.clipboard && navigator.clipboard.writeText) {
+                        await navigator.clipboard.writeText(copyBuffer.value);
+                    } else {
+                        copyBuffer.select();
+                        copyBuffer.setSelectionRange(0, 99999);
+                        document.execCommand('copy');
+                    }
+                    copyBtn.textContent = 'تم النسخ ✓';
+                    setTimeout(() => copyBtn.textContent = 'نسخ الملخص', 2000);
+                } catch (err) {
+                    copyBtn.textContent = 'تعذر النسخ';
+                }
+            });
+
+            newRfqBtn.addEventListener('click', () => {
+                rfqForm.reset();
+                rfqConfirmation.classList.add('hidden');
+                rfqForm.classList.remove('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
