@@ -1,0 +1,150 @@
+rules_version = '2';
+
+// ===============================================================
+// Assumed Data Model
+// ===============================================================
+//
+// This security rules file assumes the following data structures:
+//
+// Collection: submissions
+// Document ID: {submissionId} (auto-generated Firestore ID)
+// Purpose: B2B public RFQ / lead capture submissions for Scope X
+//          (Acrylic Fabrication & Advertising Factory - Jeddah).
+// Fields:
+//   - name: string (required, length 2..120) - Client or company contact name
+//   - phone: string (required, length 7..25) - Contact phone / WhatsApp number
+//   - location: string (required, length 2..80) - City / district location
+//   - details: string (required, length 0..2000) - Project / RFQ specifications
+//   - source: string (optional, must equal 'scope-x-web' if present) - Submission channel
+//   - status: string (optional, must equal 'جديد' on create; length 1..50 on admin update) - Lead workflow status
+//   - createdAt: timestamp (required, immutable, must equal request.time on create) - Server creation timestamp
+//
+// ===============================================================
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ===============================================================
+    // Helper Functions
+    // ===============================================================
+
+    // Check if the user is authenticated
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    // Check if the authenticated user is the authorized Scope X admin
+    function isAdmin() {
+      return isAuthenticated() &&
+        'email' in request.auth.token &&
+        request.auth.token.email == 'scopx.ksa@gmail.com';
+    }
+
+    // Check if user owns the resource (for user-owned documents)
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    // Verify UID hasn't been tampered with on create
+    function uidUnchanged() {
+      return !('uid' in request.resource.data) ||
+        request.resource.data.uid == request.auth.uid;
+    }
+
+    // Ensure uid field is not modified on update
+    function uidNotModified() {
+      return !('uid' in request.resource.data) ||
+        request.resource.data.uid == resource.data.uid;
+    }
+
+    // Validate required fields exist on incoming document
+    function hasRequiredFields(fields) {
+      return request.resource.data.keys().hasAll(fields);
+    }
+
+    // Validate that the document contains only explicitly allowed fields
+    function hasOnlyAllowedFields(fields) {
+      return request.resource.data.keys().hasOnly(fields);
+    }
+
+    // Validate string type and character length bounds
+    function validStringLength(field, minLen, maxLen) {
+      return request.resource.data[field] is string &&
+        request.resource.data[field].size() >= minLen &&
+        request.resource.data[field].size() <= maxLen;
+    }
+
+    // Validate optional string (if present, must be string within length bounds)
+    function isValidOptionalString(field, minLen, maxLen) {
+      return !(field in request.resource.data) ||
+        (request.resource.data[field] is string &&
+         request.resource.data[field].size() >= minLen &&
+         request.resource.data[field].size() <= maxLen);
+    }
+
+    // Ensure specified immutable fields are not modified during an update
+    function areImmutableFieldsUnchanged(fields) {
+      return !request.resource.data.diff(resource.data).affectedKeys().hasAny(fields);
+    }
+
+    // ===============================================================
+    // Domain Validators (Used in BOTH create and update)
+    // ===============================================================
+
+    function isValidSubmission(data) {
+      let allowedFields = [
+        'name',
+        'phone',
+        'location',
+        'details',
+        'source',
+        'status',
+        'createdAt'
+      ];
+      let requiredFields = [
+        'name',
+        'phone',
+        'location',
+        'details',
+        'createdAt'
+      ];
+
+      return hasOnlyAllowedFields(allowedFields) &&
+        hasRequiredFields(requiredFields) &&
+        validStringLength('name', 2, 120) &&
+        validStringLength('phone', 7, 25) &&
+        validStringLength('location', 2, 80) &&
+        validStringLength('details', 0, 2000) &&
+        (!('source' in data) || (data.source is string && data.source == 'scope-x-web')) &&
+        isValidOptionalString('status', 1, 50) &&
+        data.createdAt is timestamp;
+    }
+
+    // ===============================================================
+    // Collection Rules
+    // ===============================================================
+
+    match /submissions/{submissionId} {
+      // Public website visitors can submit a new RFQ document only if strict schema,
+      // value, and server-timestamp validations pass.
+      allow create: if isValidSubmission(request.resource.data) &&
+        (!('status' in request.resource.data) ||
+          (request.resource.data.status is string && request.resource.data.status == 'جديد')) &&
+        request.resource.data.createdAt == request.time;
+
+      // Only the authenticated Scope X admin can read or delete submissions.
+      allow read, delete: if isAdmin();
+
+      // Only the authenticated Scope X admin can update submissions, while preserving
+      // schema integrity and immutable creation timestamps.
+      allow update: if isAdmin() &&
+        isValidSubmission(request.resource.data) &&
+        areImmutableFieldsUnchanged(['createdAt']);
+    }
+
+    // Default deny on all other collections, documents, and subcollections
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
